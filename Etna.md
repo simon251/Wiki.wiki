@@ -11,7 +11,10 @@ Poste de travail
 - A-t-il la dernière version de Firefox ?
 - Lui a-t-on précisé que le backoffice ne fonctionne pas sous Internet Explorer ?
 
+
 Profil
+
+![](https://www.pivotaltracker.com/file_attachments/43859472/download?inline=true)
 
 - L'a-t-on invité à compléter son profil avec son compte Google+ et Twitter ?
 
