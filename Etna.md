@@ -14,7 +14,7 @@ Poste de travail
 
 Profil
 
-![](http://img-preprod.20minutes.fr:8082/r4hoFDy9Tm6DgLcpyj9pqA/4096x4096-fit)
+![](http://img-preprod.20minutes.fr:8082/vJRnn-dsSPi54eLzUxhmzA/648x415_super-escalier.jpg)
 
 - L'a-t-on invité à compléter son profil avec son compte Google+ et Twitter ?
 
