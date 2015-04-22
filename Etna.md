@@ -14,7 +14,7 @@ Poste de travail
 
 Profil
 
-![](http://assets.20mn.fr/front/images/logo.jpg?405aab0)
+![](http://img-preprod.20minutes.fr:8082/r4hoFDy9Tm6DgLcpyj9pqA/4096x4096-fit)
 
 - L'a-t-on invité à compléter son profil avec son compte Google+ et Twitter ?
 
