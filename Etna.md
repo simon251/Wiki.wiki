@@ -14,7 +14,7 @@ Poste de travail
 
 Profil
 
-![](https://www.pivotaltracker.com/file_attachments/43859472/download?inline=true)
+![](http://assets.20mn.fr/front/images/logo.jpg?405aab0)
 
 - L'a-t-on invité à compléter son profil avec son compte Google+ et Twitter ?
 
